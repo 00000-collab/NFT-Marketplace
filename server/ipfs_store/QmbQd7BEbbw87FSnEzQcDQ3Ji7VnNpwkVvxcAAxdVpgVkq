@@ -1,0 +1,11 @@
+{
+  "name": "Cyber Genesis #01",
+  "description": "First test NFT",
+  "image": "ipfs://QmVaHDi6RkEgjRPBVp3kmNKc6dKbaTPqEsMhy3yZfjsAnj",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Legendary"
+    }
+  ]
+}
