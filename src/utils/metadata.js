@@ -5,6 +5,7 @@ const STORAGE_KEY = 'nft_marketplace_metadata_v2';
 const memoryCache = new Map();
 
 export const IPFS_GATEWAYS = [
+  ...(UPLOAD_API_BASE ? [`${UPLOAD_API_BASE}/ipfs/`] : []),
   '/ipfs/',
   'http://127.0.0.1:3001/ipfs/',
   'https://gateway.pinata.cloud/ipfs/',
