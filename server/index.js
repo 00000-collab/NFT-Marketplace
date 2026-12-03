@@ -502,6 +502,7 @@ app.post('/pinata/sync', async (_req, res) => {
   }
 });
 
-app.listen(PORT, '127.0.0.1', () => {
-  console.log(`Gavel IPFS server listening on http://127.0.0.1:${PORT}`);
+const HOST = process.env.HOST || '0.0.0.0';
+app.listen(PORT, HOST, () => {
+  console.log(`Gavel IPFS server listening on http://${HOST}:${PORT}`);
 });
